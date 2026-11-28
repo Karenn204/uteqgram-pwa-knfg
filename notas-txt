@@ -1,0 +1,8 @@
+mkdir proyecto_del_curso
+cd proyecto_del_curso
+npm init -y
+npm install --save-dev http-server
+"start": "http-server"
+
+ABRIR EN LOCALHOST:8080
+
